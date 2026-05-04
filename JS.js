@@ -11,3 +11,5 @@ function calcular(a, b, c, d) {
 
   return resultado; 
 }
+
+console.log(calcular(2, 3, 4, 5));
